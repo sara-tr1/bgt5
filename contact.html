@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Contact Us</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<section>
+<p>Address: Al Hillah, 40 Street</p>
+<p>Phone: 07832263555</p>
+<div id="receipt" hidden>
+<h2>Purchase Receipt</h2>
+<p id="coffeeName"></p>
+<p id="coffeePrice"></p>
+<button onclick="confirmOrder()">Confirm Order</button>
+</div>
+<form id="contactForm">
+<label for="name">Name costmer</label>
+<input id="name" required>
+<label for="number">costmer number</label>
+<input id="number" type="number" required>
+<label for="subject">notion</label>
+<input id="subject" required>
+
+<button type="submit">Send</button>
+</form>
+</section>
+</main>
+<footer>© 2026 Coffee Factory</footer>
+<script src="jt.js"></script>
+</body>
+</html>

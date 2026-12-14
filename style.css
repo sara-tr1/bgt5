@@ -1,0 +1,60 @@
+* {box-sizing: border-box;}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5e8d8;
+  color: #402820;
+  text-align: center;
+}
+header, footer {
+  background: #4b2e20;
+  color: white;
+  padding: 20px;
+}
+nav {display: flex; justify-content: center; gap: 25px;}
+nav a {color: white; text-decoration: none;}
+nav a:hover {color: #e5bc85;}
+main {padding: 30px;}
+img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+img:hover {transform: scale(1.03);}
+ul {list-style: none; padding: 0;}
+form {max-width: 400px; margin: auto; text-align: left;}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+button {
+  background: #4b2e20;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+}
+@media (max-width: 600px) {
+  main {padding: 15px;}
+  nav {gap: 15px;}
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+button:hover {
+  background: #936342;
+  transform: scale(1.05);
+}
+button {transition: 0.3s;}
+#receipt {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 350px;
+  border-radius: 12px;
+}
